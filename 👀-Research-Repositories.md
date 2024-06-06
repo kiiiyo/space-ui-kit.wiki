@@ -4,7 +4,7 @@
 
 ### MUI Store
 
-- [url](https://mui.com/store/)
+🔗 [URL](https://mui.com/store/)
 
 #### Minimal - Client and Admin Dashboard
 
