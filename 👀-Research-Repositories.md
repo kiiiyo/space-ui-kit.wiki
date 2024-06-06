@@ -4,4 +4,6 @@
 
 ### MUI
 
-- TBD
+- Minimal - Client and Admin Dashboard
+  - [Preview](#)
+  - [Preview](#)
