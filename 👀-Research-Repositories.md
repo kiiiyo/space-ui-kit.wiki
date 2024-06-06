@@ -4,6 +4,7 @@
 
 ### MUI
 
-- Minimal - Client and Admin Dashboard
-  - [Preview](https://minimals.cc/)
-  - [Demo Repository](https://github.com/minimal-ui-kit/material-kit-react)
+#### Minimal - Client and Admin Dashboard
+
+- [Preview](https://minimals.cc/)
+- [Demo Repository](https://github.com/minimal-ui-kit/material-kit-react)
